@@ -1,4 +1,5 @@
 # Welcome to the HubBasics wiki!  
-  
-Config Tutorial: //TODO LINK  
-Item Giving Tutorial: //TODO LINK  
+
+## Quick Links:  
+[Config Tutorial](https://github.com/Fabricio20/HubBasics/blob/master/config-explain.yml)  
+Item System Tutorial  
