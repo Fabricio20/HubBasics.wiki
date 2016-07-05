@@ -62,9 +62,9 @@ When opening config.yml for the first time, this is what you will see:
 So let's start at the top;
 
 ####Messages
-Settings related to messages (To change the messages please see messages.yml)
-######Debug (Boolean value)
-This option allows you to toggle ingame debugging messages. It is not something you really need to worry about, as this option is intended for developers.
+  Settings related to messages (To change the messages please see messages.yml)
+######  Debug (Boolean value)
+  This option allows you to toggle ingame debugging messages. It is not something you really need to worry about, as this     option is intended for developers.
 
 The rest of the options are for the HubBasics modules.
 ####Connection Messages Module (connection_messages)
@@ -79,7 +79,7 @@ This is the message that will be displayed in the chat when a player leaves. <di
 This is the message that will be displayed in the chat when a player joins for the first time. <displayname> will be replaced with the players display name, and <name> will be replaced with the players name. It supports default color codes using '&' followed by the character corresponding to the color.
 
 ####Fixed Weather (fixed_weather)
-This module locks the weather to be sunny, and never rain.
+This module locks the weather to what it's current state is when you enable it.
 ######Enabled (String list value)
 This module will only be enabled in the worlds listed here.
 
