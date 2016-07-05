@@ -58,6 +58,12 @@ When opening config.yml for the first time, this is what you will see:
       - '&2This is just an example!'
       Timing: 60
       RandomOrder: false
+    bossbar_messages:
+      Enabled: true
+      Messages:
+      - '&3This server uses HubBasics!'
+      - '&2This is just an example!'
+      Timing: 15
 
 So let's start at the top;
 
@@ -153,3 +159,18 @@ These are the messages that will be broadcasted in the public chat. It supports 
 The delay between broadcasts in seconds.
 ######RandomOrder (Boolean value)
 Broadcast in a random order or chronological order.
+
+####Boss Bar Messages (bossbar_messages)
+Use the boss health bar at the top of the screen to display a message.
+######Enabled (Boolean value)
+True for enabled, false for disabled. It enables or disables the entire module.
+######Messages (String list value)
+These are the messages that will be displayed. It supports default color codes using '&' followed by the character corresponding to the color. JSON is also supported here, if you wish to select which color the bar should be. Here is an example:
+
+    {"message":"&2This is just an example!","color":"blue","style":"solid"}
+
+Message is just the message as you would normally put it, with color codes and all.
+Color is the color of the bar. It uses the [BarColor enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarColor.html)
+Style is the style of the bar. It uses the [BarStyle enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarStyle.html)
+######Timing (Integer value)
+How often the bar switches between the messages in seconds.
