@@ -62,9 +62,9 @@ When opening config.yml for the first time, this is what you will see:
 So let's start at the top;
 
 ####Messages
-  Settings related to messages (To change the messages please see messages.yml)
-######  Debug (Boolean value)
-  This option allows you to toggle ingame debugging messages. It is not something you really need to worry about, as this     option is intended for developers.
+Settings related to messages (To change the messages please see messages.yml)
+######Debug (Boolean value)
+This option allows you to toggle ingame debugging messages. It is not something you really need to worry about, as this     option is intended for developers.
 
 The rest of the options are for the HubBasics modules.
 ####Connection Messages Module (connection_messages)
