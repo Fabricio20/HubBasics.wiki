@@ -170,7 +170,7 @@ These are the messages that will be displayed. It supports default color codes u
     {"message":"&2This is just an example!","color":"blue","style":"solid"}
 
 Message is just the message as you would normally put it, with color codes and all.
-Color is the color of the bar. It uses the [BarColor enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarColor.html)
-Style is the style of the bar. It uses the [BarStyle enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarStyle.html)
+Color is the color of the bar. It uses the [BarColor enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarColor.html).
+Style is the style of the bar. It uses the [BarStyle enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarStyle.html).
 ######Timing (Integer value)
 How often the bar switches between the messages in seconds.
