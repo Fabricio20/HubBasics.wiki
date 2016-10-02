@@ -185,66 +185,137 @@ When opening config.yml for the first time, this is what you will see:
 
 
 
-You might notice that some of the keys repeat themselves, most commonly "Enabled" and "Load".
+##"Enabled" and "Load"
 ####Enabled (Boolean/String list)
-This is either true or false, corresponding to enabled and disabled, or a list of world names in which the module is enabled.
+This may be a boolean (true or false), corresponding to enabled and disabled, or a list of world names in which the module is enabled.
 
 ####Load (Boolean)
 This value is found on modules which use a list of world names. If set to false, affected module will NOT load, and vice-versa.
 
-Now, let's get into the specifics of what each variable does;
+##Items
+Items are stored in exactly the same way throughout the configuration file. 
 
-##Messages
-####Debug (Boolean)
-Enables or disables debug messages, and is intended for developers.
+    Type: POTION
+    Amount: 1
+    Name: '§3Items use our custom item serialization! NB: Still in BETA!'
+    Lore:
+    - §7Yay, you can even add lore!
+    - §aMake it fancy :)
+    Droppable: true
+    Commands:
+      OnInventoryClick:
+        Command: say Hello! I am an example!
+        UseConsole: true
+      OnRightClick:
+        Command: kill
+        UseConsole: false
+
+####Type ([Material enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html))
+Item type
+####Amount (Integer)
+Amount of item
+####Name (String)
+Item's display name
+####Lore (String list)
+This is the item's lore
+####Droppable (Boolean)
+Whether item can be dropped or not
+####SkullOwner (String)
+If the item (Type) is a skull, this is where you define the owner
+
+##Commands
+These are commands executed when a certain action is performed
+###OnInventoryClick
+Performed when item is clicked on inside users inventory
+####Command (String)
+The command, without '/'
+####UseConsole (Boolean)
+Whether to use console to execute command or not
+###OnRightClick
+Performed when someone right clicks with item in main hand
+####Command (String)
+The command, without '/'
+####UseConsole (Boolean)
+Whether to use console to execute command or not
+
+##Connection_Messages
+####Join (String)
+Message that is displayed when player joins
+####Leave (String)
+Message that is displayed when player leaves
+####FirstJoin (String)
+Message that is displayed when player joins for the first time
 
 ##Anti_Void
 ####Message (String)
-Message that is sent to player when module is triggered.
+Message that is displayed when player falls into void and gets teleported back to spawn
 
 ##Jump_Pads
 ####Force (Double)
-Force of the jump pads.
-####Material ([Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html))
-The material on which a player has to step on for the module to be triggered.
+Force of jump pads
+####Material ([Material enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html))
+Material of trigger-block
 ####RequirePressurePlate (Boolean)
-If enabled, a stone pressure plate will be required on top of the given material.
+Require stone pressure plate or not
 
 ##Double_Jump
 ####Force (Double)
-Force of the double jump.
-####Sound ([Sound](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html))
-Sound played when module is triggered.
+Force of double jump
+####Sound ([Sound enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html))
+Sound played when a player double jumps
 
 ##Advanced_Motd
 ####Motds (String list)
-All motds to be alternating between. Supports default color codes using '&'.
+List of MOTDs to alter between
 ####Switchrate (Integer)
-How often module switches to next MOTD in seconds.
+How often MOTDs are switched between in seconds
 
 ##Command_Override
-####Commands (String list)
-Blocked commands using the JSON format.
-
-    {"command":"plugin","aliases":"pl","permission":"hubbasics.bypass.plugin","message":"&cYou
-    don''t have permission to execute this command"}
-
-Command defines the command to block, in this case "plugin". Aliases are the aliases of the command, such as "pl". Permission is the permission required to bypass the override and access the command. Message is the message that is displayed when you attempt to use the command.
+####Commands (JSON list)
+List of overridden commands, permissions required to bypass override and access-denied message
 
 ##Automated_Broadcasts
 ####Messages (String list)
-List of all broadcasts. Supports default color codes using '&'.
+Messages to be broadcasted via chat
 ####Timing (Integer)
-How often a message is sent in seconds.
+How often a message is broadcasted in seconds
 ####RandomOrder (Boolean)
-Whether or not to randomize the order the messages are sent in.
+Whether or not to broadcast in the same order as the list (Messages)
 
 ##Bossbar_Messages
 ####Messages (String list)
-List of all messages. Supports default color codes using '&'.
+Messages to be broadcasted via bossbar
 ####Timing (Integer)
-How often module switches between messages in seconds.
+How often a message is broadcasted in seconds
 
+##Join_Teleport
+####X (Double)
+X coordinate
+####Y (Double)
+Y coordinate
+####Z (Double)
+Z coordinate
+####Yaw (Double)
+Yaw coordinate
+####Pitch (Double)
+World coordinate
+####World (String)
+World name
 
-THIS IS A WORK IN PROGRESS! It's currently a quarter past 5 AM, I'm going to sleep and will finish this tomorrow.
-  - Mister_2
+##Join_Items
+####ClearOnConnect (Boolean)
+Clear players inventory on connect
+####Items (Item list)
+List of items to add to inventory
+####AddOnDeath (Boolean)
+Add items back on death
+
+##Graphical_Menus
+####Menus
+#####Title (String)
+Menu inventory title
+#####Height (Integer)
+Height of menu inventory
+#####AddToInventory (Boolean)
+Add to inventory on connect/death. Requires Join_Items module to be enabled.
+
