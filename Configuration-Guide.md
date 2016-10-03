@@ -25,37 +25,37 @@ When opening config.yml for the first time, this is what you will see:
     Fixed_Weather:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
     Keep_Food:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
     Keep_Health:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
     Anti_Void:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
       Message: '&e<displayname> &9You got teleported to the spawn.'
     Jump_Pads:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
       Force: 5
       Material: REDSTONE_BLOCK
       RequirePressurePlate: false
     Double_Jump:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
       Force: 0.3
       Sound: ENTITY_BAT_TAKEOFF
     Advanced_Motd:
@@ -85,8 +85,8 @@ When opening config.yml for the first time, this is what you will see:
     Join_Teleport:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
       X: 0
       Y: 0
       Z: 0
@@ -96,8 +96,8 @@ When opening config.yml for the first time, this is what you will see:
     Join_Items:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
       ClearOnConnect: true
       Items:
       - Type: DIAMOND_SWORD
@@ -180,8 +180,8 @@ When opening config.yml for the first time, this is what you will see:
     Warps:
       Load: false
       Enabled:
-      - pvCore_HUB
-      - pvCore_HUB_the_end
+      - world
+      - world_the_end
 
 
 
