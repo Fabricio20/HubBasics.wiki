@@ -1,4 +1,4 @@
-**HubBasics** allows you to create custom items that have execute certain tasks once used. These items are used in the `Chest Menus` and `Join Items` modules.
+**HubBasics** allows you to create custom items that execute certain tasks once used. These items are used in the `Chest Menus` and `Join Items` modules.
 
 Each custom item needs a named yaml file on the `Items` folder. By default, HubBasics ships with two files `example-1.yml` and `menu-opener.yml`. The file name is treated as the ID of the item, this ID is the one you would use on the configuration of the `Chest Menus` or `Join Items` modules.
 
