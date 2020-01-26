@@ -25,7 +25,7 @@ We also support [BungeeCord/Waterfall](https://github.com/Fabricio20/HubBasics/w
 ## Installation
 * Download the [latest](https://github.com/Fabricio20/HubBasics/releases/latest) release.
 * Unzip.
-* Upload `HubBasics-Bungee.jar` to the BungeeCord server's `plugins` folder.
+* If you have BungeeCord, upload `HubBasics-Bungee.jar` to the BungeeCord server's `plugins` folder.
 * Upload `HubBasics-Spigot.jar` to the `plugins` folder of all Lobby servers.
 * Read on the configuration manuals.
 * Done!
